@@ -109,6 +109,9 @@ ORDER BY colname {ASC | DESC}
 LIMIT {count | ALL} OFFSET start;
 */
 
+-- ==========================================
+-- Step 3: CIFC Deliberate Variations
+-- ==========================================
 -- Problem 1:
 -- Pull the city, country, and longitude of every city located east of Havana,
 -- ordered from east to west.

@@ -91,6 +91,9 @@ LIMIT num_limit OFFSET num_offset;
 */
 
 SELECT * FROM employees;
+-- ==========================================
+-- Step 3: CIFC Deliberate Variations
+-- ==========================================
 -- Problem 1:
 -- Pull the employee name, role, building name, and building capacity for every
 -- employee who has been employed for at least 5 years. Sort by building capacity
